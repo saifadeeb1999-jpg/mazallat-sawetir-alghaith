@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mazallat-sawetir-alghaith.vercel.app/sitemap.xml
